@@ -1,1 +1,1 @@
-Welcome to the PowerApps_TestStudio wiki!
+Welcome to the PowerPlattform_TestStudio wiki!
